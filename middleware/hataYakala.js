@@ -3,12 +3,11 @@ function bulunamadi(req, res) {
 }
 
 function hataYakala(err, req, res, next) {
-  console.error('Beklenmeyen hata:', err.message);
-
   if (err.type === 'entity.parse.failed') {
     return res.status(400).json({ hata: 'Gönderilen JSON geçersiz' });
   }
 
+  console.error('Beklenmeyen hata:', err.message);
   res.status(500).json({ hata: 'Sunucuda beklenmeyen bir hata oluştu' });
 }
 
