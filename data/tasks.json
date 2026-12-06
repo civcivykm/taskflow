@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Login sayfası API'sini yaz",
+    "description": "Giriş endpoint'i, token üretimi ve testleri",
+    "status": "completed",
+    "priority": "high",
+    "assignee": "musa",
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-06T00:24:07.272Z"
+  },
+  {
+    "id": 2,
+    "title": "Veritabanı şemasını tasarla",
+    "description": "Görev, proje ve çalışan tablolarının ilişkileri",
+    "status": "completed",
+    "priority": "high",
+    "assignee": "oykum",
+    "createdAt": "2026-12-01T10:15:00.000Z",
+    "updatedAt": "2026-12-03T11:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "title": "Backend loglama altyapısı",
+    "description": "Tüm isteklerin log dosyasına yazılması",
+    "status": "in-progress",
+    "priority": "medium",
+    "assignee": "oykum",
+    "createdAt": "2026-12-02T08:45:00.000Z",
+    "updatedAt": "2026-12-04T09:20:00.000Z"
+  },
+  {
+    "id": 4,
+    "title": "Ana sayfa tasarımı",
+    "description": "Figma tasarımının HTML/CSS'e dönüştürülmesi",
+    "status": "in-progress",
+    "priority": "medium",
+    "assignee": "ayse",
+    "createdAt": "2026-12-02T13:00:00.000Z",
+    "updatedAt": "2026-12-04T16:10:00.000Z"
+  },
+  {
+    "id": 5,
+    "title": "Postman test senaryoları",
+    "description": "Tüm CRUD endpoint'leri için test koleksiyonu",
+    "status": "in-progress",
+    "priority": "high",
+    "assignee": "musa",
+    "createdAt": "2026-12-03T09:30:00.000Z",
+    "updatedAt": "2026-12-06T00:24:13.981Z"
+  },
+  {
+    "id": 6,
+    "title": "README dokümanını yaz",
+    "description": "Kurulum ve çalıştırma adımları",
+    "status": "todo",
+    "priority": "low",
+    "assignee": "ayse",
+    "createdAt": "2026-12-03T14:00:00.000Z",
+    "updatedAt": "2026-12-03T14:00:00.000Z"
+  },
+  {
+    "id": 7,
+    "title": "Backend hata yönetimi",
+    "description": "Merkezi hata yakalayıcı middleware",
+    "status": "todo",
+    "priority": "medium",
+    "assignee": "oykum",
+    "createdAt": "2026-12-04T10:00:00.000Z",
+    "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+    "id": 9,
+    "title": "Postman testlerini tamamla",
+    "description": "CRUD endpoint'lerinin ekran görüntülerini al",
+    "status": "todo",
+    "priority": "high",
+    "assignee": "oykum",
+    "createdAt": "2026-12-06T00:23:43.141Z",
+    "updatedAt": "2026-12-06T00:23:43.141Z"
+  }
+]
